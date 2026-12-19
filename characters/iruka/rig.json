@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "modelName": "iruka",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "headPivot": [
     432,
     218
@@ -77,17 +77,17 @@
       "group": "body",
       "zIndex": 2,
       "pivot": [
-        358,
-        374
+        362,
+        376
       ],
       "meshCols": 10,
       "meshRows": 14,
       "src": "parts/arm_R.png",
       "bounds": {
-        "x": 48,
-        "y": 341,
-        "w": 336,
-        "h": 86
+        "x": 232,
+        "y": 350,
+        "w": 179,
+        "h": 313
       },
       "visible": true,
       "opacity": 1
@@ -99,17 +99,17 @@
       "group": "body",
       "zIndex": 3,
       "pivot": [
-        506,
-        374
+        502,
+        376
       ],
       "meshCols": 10,
       "meshRows": 14,
       "src": "parts/arm_L.png",
       "bounds": {
-        "x": 480,
-        "y": 342,
-        "w": 336,
-        "h": 85
+        "x": 454,
+        "y": 349,
+        "w": 179,
+        "h": 313
       },
       "visible": true,
       "opacity": 1
