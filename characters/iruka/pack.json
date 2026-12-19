@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "id": "iruka",
+  "order": 100,
+  "accent": "#4ae0b1",
+  "assetBase": ".",
+  "rig": "rig.json",
+  "avatar": {
+    "candidates": ["avatar.png", "parts/face_base.png"],
+    "badgeStyle": "portrait"
+  },
+  "render": {
+    "bangsShadow": {
+      "alpha": 0.1,
+      "offsetY": 6
+    }
+  },
+  "license": "CC-BY-NC-ND-4.0",
+  "i18n": {
+    "zh-CN": {
+      "name": "iRUKA",
+      "studioTitle": "iRUKA Studio",
+      "tagline": "薄荷绿挑染棕色短发、粉色蝴蝶结连衣裙与海豚尾巴的角色",
+      "featureHint": "金色眼眸、薄荷绿挑染棕色短发、白领蝴蝶结粉色百褶连衣裙、海豚尾巴",
+      "keywords": "iRUKA, 이루카, iruka, 棕色短发, 薄荷绿, 金色眼眸, 粉色连衣裙, 蝴蝶结, 百褶裙, 海豚尾巴"
+    },
+    "zh-TW": {
+      "name": "iRUKA",
+      "studioTitle": "iRUKA Studio",
+      "tagline": "薄荷綠挑染棕色短髮、粉色蝴蝶結連衣裙與海豚尾巴的角色",
+      "featureHint": "金色眼眸、薄荷綠挑染棕色短髮、白領蝴蝶結粉色百褶連衣裙、海豚尾巴",
+      "keywords": "iRUKA, 이루카, iruka, 棕色短髮, 薄荷綠, 金色眼眸, 粉色連衣裙, 蝴蝶結, 百褶裙, 海豚尾巴"
+    },
+    "en": {
+      "name": "iRUKA",
+      "studioTitle": "iRUKA Studio",
+      "tagline": "Character with mint-highlighted brown bob hair, pink ribbon dress, and dolphin tail",
+      "featureHint": "Golden eyes, brown bob with mint tips, white-collar pink ribbon pleated dress, dolphin tail",
+      "keywords": "iRUKA, 이루카, iruka, brown bob, mint hair, golden eyes, pink dress, ribbon, pleated skirt, dolphin tail"
+    },
+    "ja": {
+      "name": "iRUKA",
+      "studioTitle": "iRUKA Studio",
+      "tagline": "ミントのインナーカラー入り茶色ボブ、ピンクのリボンワンピースとイルカの尻尾のキャラクター",
+      "featureHint": "金色の瞳、ミントカラーの茶色ボブ、白襟とリボン付きピンクのプリーツワンピース、イルカの尻尾",
+      "keywords": "iRUKA, 이루카, iruka, 茶色ボブ, ミント, 金色の瞳, ピンクワンピース, リボン, プリーツスカート, イルカの尻尾"
+    },
+    "ko": {
+      "name": "iRUKA(이루카)",
+      "studioTitle": "iRUKA(이루카) Studio",
+      "tagline": "민트 포인트 갈색 단발과 분홍 리본 원피스, 돌고래 꼬리의 캐릭터",
+      "featureHint": "금빛 눈, 민트 포인트 갈색 단발, 흰 카라·리본 분홍 주름 원피스, 돌고래 꼬리",
+      "keywords": "iRUKA, 이루카, iruka, 갈색 단발, 민트, 금빛 눈, 분홍 원피스, 리본, 주름치마, 돌고래 꼬리"
+    }
+  }
+}

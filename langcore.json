@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "name": {
+    "zh-CN": "iRUKA 角色包",
+    "zh-TW": "iRUKA 角色包",
+    "en": "iRUKA Character Pack",
+    "ja": "iRUKA キャラクターパック",
+    "ko": "iRUKA 캐릭터 팩"
+  },
+  "description": "iRUKA — brown bob hair with mint inner highlights, golden eyes, pink ribbon pleated dress, and dolphin tail.",
+  "author": "fregmented",
+  "license": "CC-BY-NC-ND-4.0",
+  "characters": [
+    {
+      "id": "iruka",
+      "pack": "characters/iruka/pack.json"
+    }
+  ]
+}
